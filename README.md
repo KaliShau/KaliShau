@@ -29,12 +29,10 @@ const kaliShau = {
   role: "Full Stack Developer",
   stack: ["TypeScript", "React", "Next.js", "Node.js", "Python"],
   tools: ["Docker", "Git", "Linux", "PostgreSQL"],
-  currentlyBuilding: "Chainx — мини-социальная сеть",
   motto: "Пишу код, который приятно читать и легко поддерживать",
 };
 ```
 
-- 🔭 Сейчас развиваю **[Chainx](https://github.com/KaliShau/Chainx)** — мини-социальную сеть
 - 🌱 Углубляюсь в **TypeScript**, **Next.js** и архитектуру веб-приложений
 - 💬 Открыт к обсуждению **React**, **Node.js**, **Python** и всего вокруг веба
 - ⚡ В свободное время — **Linux**, **Docker** и автоматизация рутины
